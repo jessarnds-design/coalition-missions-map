@@ -1,12 +1,12 @@
 {
   "meta": {
     "title": "Coalition Missions Impact",
-    "generated": "2026-11-28",
+    "generated": "2026-12-03",
     "timezone": "America/Los_Angeles",
-    "churches_checked": 85,
-    "churches_publishing": 32,
-    "published_listings": 216,
-    "unique_missionaries_orgs": 203,
+    "churches_checked": 84,
+    "churches_publishing": 31,
+    "published_listings": 215,
+    "unique_missionaries_orgs": 202,
     "countries_reached": 49,
     "countries": [
       "Albania",
@@ -77,8 +77,8 @@
       "Southeast Asia",
       "Western Asia"
     ],
-    "sending_churches": 32,
-    "note": "Based only on what 32 of 85 Coalition Map churches publish online. This count is cross-cultural evangelism and church planting; local outreach ministries are not counted. Sensitive workers are shown at region level only, without names. Many churches support missionaries they do not name on their websites. Doxa Church, Rocklin, was added November 27, 2026 from its public Cape Town church-plant announcement. Eight Central Valley churches and Grace Church of the Valley, Kingsburg, were reviewed November 28, 2026."
+    "sending_churches": 31,
+    "note": "Based only on what 31 of 84 Coalition Map churches publish online. This count is cross-cultural evangelism and church planting; local outreach ministries are not counted. Sensitive workers are shown at region level only, without names. Many churches support missionaries they do not name on their websites. Doxa Church, Rocklin, was added November 27, 2026 from its public Cape Town church-plant announcement. Eight Central Valley churches and Grace Church of the Valley, Kingsburg, were reviewed November 28, 2026. Lighthouse Bible Fellowship, Fremont, was removed December 3, 2026 after the church closed."
   },
   "churches": [
     {
@@ -1753,25 +1753,6 @@
           "org": "ECMI International (through partnership with Community Bible Church, Vallejo)",
           "field": "Field not stated on the church's public page",
           "ministry": "missions agency support",
-          "note": "",
-          "prayer_only": false,
-          "sensitive": false
-        }
-      ],
-      "undisclosed_count": 0
-    },
-    {
-      "id": "Lighthouse Bible Fellowship",
-      "name": "Lighthouse Bible Fellowship, Fremont",
-      "city": "Fremont",
-      "lat": 37.5686354,
-      "lon": -121.9702431,
-      "listings": [
-        {
-          "display": "Pastor Theo Shimray (also spelled Shimary on the same page)",
-          "org": "",
-          "field": "India",
-          "ministry": "pastoring, church planting, and building a seminary",
           "note": "",
           "prayer_only": false,
           "sensitive": false
@@ -3523,16 +3504,6 @@
           "church_id": "Grace Church of Santa Rosa",
           "note": "",
           "prayer_only": true,
-          "sensitive": false
-        },
-        {
-          "display": "Pastor Theo Shimray (also spelled Shimary on the same page)",
-          "org": "",
-          "ministry": "pastoring, church planting, and building a seminary",
-          "church": "Lighthouse Bible Fellowship, Fremont",
-          "church_id": "Lighthouse Bible Fellowship",
-          "note": "",
-          "prayer_only": false,
           "sensitive": false
         },
         {
@@ -5966,15 +5937,6 @@
       "to_key": "Central and South America",
       "to_lat": -10.0,
       "to_lon": -60.0
-    },
-    {
-      "from_id": "Lighthouse Bible Fellowship",
-      "from_name": "Lighthouse Bible Fellowship, Fremont",
-      "from_lat": 37.5686354,
-      "from_lon": -121.9702431,
-      "to_key": "India",
-      "to_lat": 21.0,
-      "to_lon": 78.0
     },
     {
       "from_id": "Living Word Fellowship",
